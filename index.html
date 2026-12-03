@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renko: Boya &amp; Çiz — 2–8 Yaş Çocuklar İçin Güvenli ve Reklamsız Boyama Dünyası</title>
+  <meta name="description" content="660+ boyama sayfası, 12 yaratıcı mod, 17 macera dünyası, 10 mini oyun, TR & EN sesli eğitim ve %100 reklamsız çocuk güvenliği. Acorn Trail Studio.">
+  <meta property="og:title" content="Renko: Boya & Çiz — 2–8 Yaş Çocuklar İçin Boyama ve Çizim">
+  <meta property="og:description" content="660+ boyama sayfası, 12 mod, 17 dünya, 10 mini oyun · %100 Reklamsız · Çevrimdışı · Ebeveyn Korumalı.">
+  <meta property="og:image" content="https://ozkanceng.github.io/renko/assets/feature_tr.jpg">
+  <meta property="og:url" content="https://ozkanceng.github.io/renko/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFF9EE;
+      --surface: #FFFFFF;
+      --ink: #3B281E;
+      --muted: #6C584D;
+      --teal: #0F848D;
+      --teal-soft: #E3F6F6;
+      --orange: #F07328;
+      --orange-dark: #B54708;
+      --green: #1F8A4C;
+      --pink: #E6457A;
+      --purple: #6F4CE2;
+      --border: #EFE2CC;
+      --radius: 22px;
+      --shadow: 0 14px 34px rgba(59, 40, 30, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    h1, h2, h3, .brand { font-family: 'Baloo 2', cursive, sans-serif; line-height: 1.15; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Nav */
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 249, 238, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 0; gap: 16px; flex-wrap: wrap;
+    }
+    .brand-link { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 800; font-size: 1.35rem; }
+    .brand-link:hover { text-decoration: none; }
+    .brand-link img { width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+    .nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; font-weight: 700; font-size: 0.96rem; }
+    .nav-links a { color: var(--ink); }
+    .lang-btn {
+      border: 2px solid var(--teal); background: var(--surface); color: var(--teal);
+      font-family: inherit; font-weight: 800; border-radius: 999px;
+      padding: 6px 14px; cursor: pointer; font-size: 0.88rem;
+    }
+    .lang-btn:hover { background: var(--teal); color: #fff; }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 36px;
+      background: linear-gradient(180deg, #E2F5FF 0%, #FFF9EE 100%);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center;
+    }
+    @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: 0.84rem;
+      color: #fff;
+    }
+    .badge.age { background: var(--pink); }
+    .badge.adfree { background: var(--green); }
+    .badge.offline { background: var(--teal); }
+    .badge.edu { background: var(--purple); }
+    .hero h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); margin: 0 0 14px; color: var(--ink); }
+    .hero p.lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 14px 26px; border-radius: 999px; font-weight: 800; font-size: 1.02rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #F5842A, #D9531E);
+      color: #fff; box-shadow: 0 10px 24px rgba(217, 83, 30, 0.28);
+    }
+    .btn-secondary {
+      background: var(--surface); color: var(--ink);
+      border: 2px solid var(--border);
+    }
+    .hero-art {
+      border-radius: var(--radius); overflow: hidden;
+      border: 5px solid #fff; box-shadow: 0 20px 44px rgba(15, 132, 141, 0.18);
+      background: #fff;
+    }
+    .hero-art img { display: block; width: 100%; height: auto; }
+
+    /* Stats */
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px; margin: 28px 0 12px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 16px; text-align: center; box-shadow: var(--shadow);
+    }
+    .stat-num { font-family: 'Baloo 2', cursive; font-size: 2rem; font-weight: 800; color: var(--teal); line-height: 1.1; }
+    .stat-label { font-size: 0.92rem; font-weight: 700; color: var(--muted); margin-top: 4px; }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .section-title { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 8px; text-align: center; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 30px; font-size: 1.04rem; }
+
+    /* Feature Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 24px; box-shadow: var(--shadow);
+    }
+    .card-ico {
+      width: 48px; height: 48px; border-radius: 14px; display: inline-flex;
+      align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 12px;
+      background: var(--teal-soft);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.28rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    /* Gallery */
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px;
+    }
+    .shot {
+      background: var(--surface); border-radius: 18px; overflow: hidden;
+      border: 3px solid #fff; box-shadow: var(--shadow);
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+
+    /* Trust / Teacher Approved Banner */
+    .trust-box {
+      background: linear-gradient(135deg, #0F848D, #196875);
+      color: #fff; border-radius: 26px; padding: 34px 28px;
+      box-shadow: 0 18px 40px rgba(15, 132, 141, 0.22);
+    }
+    .trust-box h2 { margin: 0 0 10px; font-size: 2rem; color: #fff; }
+    .trust-box p { color: rgba(255,255,255,0.92); max-width: 760px; }
+    .trust-list {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px; margin-top: 20px; list-style: none; padding: 0;
+    }
+    .trust-list li {
+      background: rgba(255,255,255,0.12); border-radius: 14px; padding: 14px 16px;
+      font-weight: 700; font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border); padding: 34px 0 46px;
+      background: #FFF3DE; color: var(--muted); font-size: 0.94rem;
+    }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 700; }
+
+    /* Language switching */
+    body.lang-en [data-lang="tr"] { display: none; }
+    body.lang-tr [data-lang="en"] { display: none; }
+  </style>
+</head>
+<body class="lang-tr">
+  <header>
+    <div class="container nav">
+      <a class="brand-link" href="#top">
+        <img src="assets/icon.png" alt="Renko logo">
+        <span data-lang="tr">Renko: Boya &amp; Çiz</span>
+        <span data-lang="en">Renko: Color &amp; Draw</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features"><span data-lang="tr">Özellikler</span><span data-lang="en">Features</span></a>
+        <a href="#gallery"><span data-lang="tr">Ekran Görüntüleri</span><span data-lang="en">Screenshots</span></a>
+        <a href="#safety"><span data-lang="tr">Çocuk Güvenliği</span><span data-lang="en">Kid Safety</span></a>
+        <a href="privacy/"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="terms/"><span data-lang="tr">Koşullar</span><span data-lang="en">Terms</span></a>
+        <button class="lang-btn" id="langToggle" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badges">
+            <span class="badge age"><span data-lang="tr">2–8 Yaş</span><span data-lang="en">Ages 2–8</span></span>
+            <span class="badge adfree"><span data-lang="tr">%100 Reklamsız</span><span data-lang="en">100% Ad-Free</span></span>
+            <span class="badge offline"><span data-lang="tr">Çevrimdışı Oynanır</span><span data-lang="en">Works Offline</span></span>
+            <span class="badge edu"><span data-lang="tr">TR &amp; EN Sesli</span><span data-lang="en">EN &amp; TR Voice</span></span>
+          </div>
+
+          <h1 data-lang="tr">Küçük Eller İçin Sakin, Eğitici ve Reklamsız Boyama Dünyası</h1>
+          <h1 data-lang="en">A Calm, Educational &amp; Ad-Free Coloring World for Kids</h1>
+
+          <p class="lead" data-lang="tr">
+            660'tan fazla özenle çizilmiş boyama sayfası, 12 yaratıcı mod, 17 macera dünyası ve 10 eğitici mini oyun. Türkçe ve İngilizce sesli renk, harf ve rakam öğretimiyle çocukların hayal gücü güvenle gelişir.
+          </p>
+          <p class="lead" data-lang="en">
+            Over 660 hand-crafted coloring pages, 12 creative modes, 17 adventure worlds, and 10 educational mini games. Spoken English &amp; Turkish colors, letters, and numbers in a 100% ad-free, offline studio.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.acorntrail.renko" target="_blank" rel="noopener">
+              <span data-lang="tr">Google Play'de Görüntüle</span>
+              <span data-lang="en">Get it on Google Play</span>
+            </a>
+            <a class="btn btn-secondary" href="privacy/">
+              <span data-lang="tr">Gizlilik Politikası</span>
+              <span data-lang="en">Privacy Policy</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img data-lang="tr" src="assets/feature_tr.jpg" alt="Renko: Boya & Çiz tanıtım görseli">
+          <img data-lang="en" src="assets/feature_en.jpg" alt="Renko: Color & Draw feature graphic">
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat-card">
+          <div class="stat-num">660+</div>
+          <div class="stat-label"><span data-lang="tr">Boyama Sayfası</span><span data-lang="en">Coloring Pages</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">12</div>
+          <div class="stat-label"><span data-lang="tr">Yaratıcı Boyama Modu</span><span data-lang="en">Creative Modes</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">17</div>
+          <div class="stat-label"><span data-lang="tr">Macera Dünyası</span><span data-lang="en">Adventure Worlds</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">10</div>
+          <div class="stat-label"><span data-lang="tr">Eğitici Mini Oyun</span><span data-lang="en">Mini Games</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">0</div>
+          <div class="stat-label"><span data-lang="tr">Reklam ve Takipçi</span><span data-lang="en">Ads or Trackers</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2 class="section-title"><span data-lang="tr">Oyunla Öğrenen Yaratıcı Özellikler</span><span data-lang="en">Creative Learning Through Play</span></h2>
+        <p class="section-sub" data-lang="tr">Okul öncesi ve ilkokul başlangıcı (2–8 yaş) gelişim basamaklarına uygun, yüksek uyaranlı karmaşa yerine dingin odaklanma sunan pedagojik tasarım.</p>
+        <p class="section-sub" data-lang="en">Thoughtfully crafted for preschool &amp; early elementary milestones (ages 2–8), encouraging calm focus instead of overstimulating clutter.</p>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-ico">🎨</div>
+            <h3><span data-lang="tr">12 Yaratıcı Boyama Modu</span><span data-lang="en">12 Creative Art Modes</span></h3>
+            <p data-lang="tr">Dokun Boya, Fırça, Sihirli Su, Gece Işıltısı, Sayılarla Boyama, Ayna Simetrisi, Piksel Sanatı, Damla, Sahne Oluşturucu, Mevsimler, Serbest Çizim ve Renk Karışım Laboratuvarı.</p>
+            <p data-lang="en">Tap to Fill, Brush, Magic Water, Night Glow, Color by Numbers, Mirror Symmetry, Pixel Art, Drops, Scene Builder, Seasons, Free Draw, and Color Mixing Lab.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-ico">🗣️</div>
+            <h3><span data-lang="tr">TR &amp; EN Sesli Öğretim</span><span data-lang="en">Bilingual EN &amp; TR Voice</span></h3>
+            <p data-lang="tr">Her renk, harf (Türkçe 29 / İngilizce 26) ve rakam dokunulduğunda net ve sıcak insan seslendirmesiyle okunur; çocuklar doğal biçimde iki dilde kelime dağarcığı geliştirir.</p>
+            <p data-lang="en">Every color, letter (26 EN / 29 TR), and number is spoken warmly on tap, helping young learners pick up vocabulary naturally in both English and Turkish.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-ico">🎹</div>
+            <h3><span data-lang="tr">Oyun Parkı: Piyano &amp; 10 Oyun</span><span data-lang="en">Play Park: Piano &amp; 10 Games</span></h3>
+            <p data-lang="tr">Gerçek enstrüman tınılı Piyano ve Davul, Renkleri Öğren, Balon Patlat, Yapboz, Nokta Birleştir, Gölge Eşleştir, Hafıza, Şekil Ayırma ve Karakter Giydirme.</p>
+            <p data-lang="en">Real-tone Piano &amp; Drums, Learn Colors, Balloon Pop, Jigsaw Puzzle, Dot-to-Dot, Shadow Match, Memory, Color Sort, and Character Dress-Up.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-ico">🗺️</div>
+            <h3><span data-lang="tr">17 Temalı Macera Dünyası</span><span data-lang="en">17 Themed Adventure Worlds</span></h3>
+            <p data-lang="tr">Çiftlik, Okyanus, Uzay, Dinozorlar, Masal Kalesi, Taşıtlar, Orman, Müzik, Mevsimler ve daha fazlası — her biri yaşa göre kademeli zorlukta 336+ seviye.</p>
+            <p data-lang="en">Farm, Ocean, Space, Dinosaurs, Fairy Castle, Vehicles, Forest, Music, Seasons and more — with 336+ progressive levels tailored by age.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-ico">🖼️</div>
+            <h3><span data-lang="tr">Sergi Duvarı, Albüm &amp; Yazdırma</span><span data-lang="en">Art Gallery, Album &amp; Print</span></h3>
+            <p data-lang="tr">Çocukların tamamladığı resimler Renko'nun Sergi Duvarı'nda çerçevelenir; ebeveynler kapı arkasından yüksek çözünürlükle kaydedip ev yazıcısından çıkarabilir.</p>
+            <p data-lang="en">Finished artwork hangs proudly on Renko's Art Wall; parents can save high-res prints behind the parent gate.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-ico">♿</div>
+            <h3><span data-lang="tr">Kapsayıcı Erişilebilirlik</span><span data-lang="en">Inclusive Accessibility</span></h3>
+            <p data-lang="tr">Solak modu (araç çubuğu otomatik yer değiştirir), renk körlüğü desen/etiket desteği, sakin ses ayarı, günlük süre limiti ve 4 ayrı çocuk profili.</p>
+            <p data-lang="en">Left-handed toolbar mode, color-blindness pattern cues, gentle audio controls, daily screen-time limits, and up to 4 child profiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="padding-top: 12px;">
+      <div class="container">
+        <h2 class="section-title"><span data-lang="tr">Uygulamadan Görüntüler</span><span data-lang="en">Inside Renko</span></h2>
+        <p class="section-sub" data-lang="tr">Telefon ve tabletlerde yatay tam ekran keyfi için tasarlanmış yüksek çözünürlüklü arayüz.</p>
+        <p class="section-sub" data-lang="en">Designed for joyful landscape play across phones and tablets.</p>
+
+        <div class="gallery" data-lang="tr">
+          <div class="shot"><img src="assets/tr_01_hero_660_pages.jpg" alt="660+ boyama sayfası ve 12 yaratıcı mod" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_02_tap_brush_modes.jpg" alt="Dokun Boya, Fırça ve Simli Kalemler" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_03_glow_water_mirror.jpg" alt="Gece Işıltısı, Sihirli Su ve Renk Laboratuvarı" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_04_letters_numbers.jpg" alt="Sesli Renkler, Harfler ve Rakamlar" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_05_music_park.jpg" alt="10 Mini Oyun, Piyano ve Davul" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_06_adventure_worlds.jpg" alt="17 Macera Dünyası" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_07_wall_treehouse.jpg" alt="Sergi Duvarı, Albüm ve Sihirli Işıltı" loading="lazy"></div>
+          <div class="shot"><img src="assets/tr_08_safe_offline_parents.jpg" alt="%100 Reklamsız, Çevrimdışı ve Çocuk Güvenli" loading="lazy"></div>
+        </div>
+
+        <div class="gallery" data-lang="en">
+          <div class="shot"><img src="assets/en_01_hero_660_pages.jpg" alt="660+ Coloring Pages and 12 Creative Modes" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_02_tap_brush_modes.jpg" alt="Tap to Fill, Brushes and Glitter Pens" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_03_glow_water_mirror.jpg" alt="Night Glow, Magic Water and Color Lab" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_04_letters_numbers.jpg" alt="Spoken Colors, Letters and Numbers" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_05_music_park.jpg" alt="10 Mini Games, Piano and Drums" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_06_adventure_worlds.jpg" alt="17 Adventure Worlds" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_07_wall_treehouse.jpg" alt="Art Gallery, Album and Magic Glow" loading="lazy"></div>
+          <div class="shot"><img src="assets/en_08_safe_offline_parents.jpg" alt="100% Ad-Free, Offline and Kid-Safe" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="container">
+        <div class="trust-box">
+          <h2><span data-lang="tr">Ebeveynler İçin Tasarlanmış Çocuk Güvenliği</span><span data-lang="en">Built for Parents' Peace of Mind</span></h2>
+          <p data-lang="tr">Renko, COPPA, GDPR, KVKK ve Google Play Aileler (Families) politikalarına tam uyumlu olarak sıfır reklam ve sıfır veri toplama ilkesiyle geliştirilmiştir.</p>
+          <p data-lang="en">Renko is engineered with zero ads and zero personal data collection, adhering strictly to COPPA, GDPR, KVKK, and Google Play Families policies.</p>
+          <ul class="trust-list">
+            <li><span data-lang="tr">✓ Sıfır reklam, sıfır üçüncü taraf takipçi veya analiz SDK'sı</span><span data-lang="en">✓ Zero ads, zero third-party analytics or tracking SDKs</span></li>
+            <li><span data-lang="tr">✓ Çift aşamalı Ebeveyn Kapısı (2 sn basılı tut + matematik sorusu)</span><span data-lang="en">✓ Two-step Parent Gate (2s hold + math verification)</span></li>
+            <li><span data-lang="tr">✓ Çevrimdışı çalışır; resimler ve profiller yalnızca cihazınızda kalır</span><span data-lang="en">✓ Works offline; drawings and profiles stay strictly on-device</span></li>
+            <li><span data-lang="tr">✓ Ücretsiz başlangıç; isteğe bağlı Tam Sürüm yalnız ebeveyn alanında</span><span data-lang="en">✓ Free to start; optional Full Access only behind Parent Gate</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <strong>Acorn Trail Studio</strong> · Renko: Boya &amp; Çiz<br>
+        <span data-lang="tr">Destek &amp; İletişim:</span><span data-lang="en">Support &amp; Contact:</span>
+        <a href="mailto:info@sorumatik.co">info@sorumatik.co</a>
+      </div>
+      <div class="footer-links">
+        <a href="privacy/"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="tr/">Türkçe Gizlilik</a>
+        <a href="en/">English Privacy</a>
+        <a href="terms/"><span data-lang="tr">Kullanım Koşulları</span><span data-lang="en">Terms of Use</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      function setLang(l) {
+        document.body.className = l === 'en' ? 'lang-en' : 'lang-tr';
+        document.documentElement.lang = l;
+        btn.textContent = l === 'en' ? 'TR' : 'EN';
+      }
+      const userLang = (navigator.language || 'tr').toLowerCase();
+      if (location.search.includes('lang=en') || (!location.search.includes('lang=tr') && !userLang.startsWith('tr'))) {
+        setLang('en');
+      }
+      btn.addEventListener('click', function () {
+        setLang(document.body.classList.contains('lang-en') ? 'tr' : 'en');
+      });
+    })();
+  </script>
+</body>
+</html>
